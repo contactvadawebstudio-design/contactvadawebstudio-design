@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="D² Controllers — apps de gestión a medida para negocios reales">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E6FF2"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<linearGradient id="barra" x1="0" x2="1"><stop offset="0" stop-color="#2E6FF2"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<radialGradient id="luz" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#1c3a73" stop-opacity="0.9"/><stop offset="1" stop-color="#0f1a2e" stop-opacity="0"/></radialGradient>
+<pattern id="rejilla" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+<style>
+.f{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.entra{animation:entra .9s ease-out both}
+.d1{animation-delay:.15s} .d2{animation-delay:.35s} .d3{animation-delay:.55s}
+@keyframes entra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.brillo{animation:brillo 4s ease-in-out infinite}
+@keyframes brillo{0%,100%{opacity:.55}50%{opacity:1}}
+.barra{animation:crece 1.2s .6s cubic-bezier(.2,.8,.2,1) both;transform-origin:left}
+@keyframes crece{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.punto{animation:late 2s ease-in-out infinite}
+@keyframes late{0%,100%{opacity:.35}50%{opacity:1}}
+</style>
+</defs>
+<rect width="1200" height="320" rx="24" fill="#0f1a2e"/>
+<rect width="1200" height="320" rx="24" fill="url(#rejilla)"/>
+<rect width="1200" height="320" rx="24" fill="url(#luz)" class="brillo"/>
+<g class="entra">
+<rect x="80" y="92" width="136" height="136" rx="38" fill="url(#g)"/>
+<svg x="113" y="120" width="70" height="80" viewBox="567 479 912 1030" fill="#FBFBF8"><path d="M 577.046 550.144 L 804.976 550.299 C 912.009 550.27 1034.95 542.373 1134.73 583.223 C 1135.03 666.04 1134.92 748.858 1134.39 831.675 C 1093.66 796.669 1043.99 780.237 991.416 774.089 C 962.148 770.666 933.318 771.642 903.912 771.684 C 867.257 771.849 830.601 771.747 793.948 771.38 L 793.921 1278.35 C 822.347 1278.55 859.28 1279.62 887.403 1278.06 C 894.263 1278.45 901.157 1278.33 908 1278.45 C 1000.37 1280.19 1088.17 1273.94 1157.91 1203.93 C 1200.44 1160.46 1227.12 1103.96 1233.68 1043.5 C 1236.37 1017.6 1235.46 983.689 1235.45 957.245 C 1281.82 957.439 1328.2 957.36 1374.57 957.011 C 1405.61 957.456 1436.88 957.061 1467.98 957.25 C 1468.08 994.114 1469.31 1035.59 1464.99 1071.64 C 1452.42 1176.61 1399.33 1278.15 1325.01 1352.51 C 1226.96 1450.63 1098.76 1498.86 960.843 1498.22 C 909.598 1497.98 856.439 1497.74 805.288 1498.32 C 730.791 1496.77 651.803 1498.01 577.125 1498.22 L 577.046 550.144 z"/><path d="M 1172.93 655.298 C 1172.76 649.382 1172.72 643.463 1172.8 637.546 C 1173.32 597.384 1189.81 559.083 1218.63 531.106 C 1247.56 503.444 1286.43 488.617 1326.43 489.981 C 1364.89 491.143 1404.12 507.066 1430.63 535.334 C 1455.14 561.628 1468.32 596.513 1467.32 632.446 C 1465.34 689.694 1426.72 715.46 1388.09 750.768 C 1363.86 772.731 1339.74 794.816 1315.72 817.021 C 1352.04 818.49 1389.54 816.542 1425.95 817.355 C 1436.06 817.581 1449.78 817.863 1459.71 816.884 C 1463.28 817.126 1464.85 816.7 1467.57 818.432 C 1468.65 826.436 1468.08 840.639 1468.05 849.165 L 1467.96 901.124 L 1330.76 900.99 C 1307.24 900.997 1281.4 900.494 1258.02 901.203 C 1233.1 900.214 1202.7 901.021 1177.36 901.018 L 1177.26 837.281 L 1350.52 678.856 C 1365.45 665.175 1376.43 652.117 1376.98 630.637 C 1377.2 616.75 1371.75 603.372 1361.87 593.604 C 1351.48 583.118 1337.8 577.748 1323.18 577.712 C 1307.38 577.526 1292.18 583.789 1281.1 595.056 C 1263.2 613.233 1261.75 631.456 1262.11 655.222 L 1172.93 655.298 z"/></svg>
+</g>
+<text x="256" y="150" class="f entra d1" font-size="54" font-weight="700" fill="#FBFBF8" letter-spacing="1">D² Controllers</text>
+<text x="258" y="196" class="f entra d2" font-size="25" fill="#c3cede">Apps de gestión a medida para negocios reales</text>
+<rect x="258" y="222" width="300" height="6" rx="3" fill="url(#barra)" class="barra"/>
+<g class="f entra d3" font-size="19" fill="#9fb0c8">
+<circle cx="266" cy="262" r="5" fill="#10B981" class="punto"/><text x="280" y="268">En producción con clientes reales · discotecas · gimnasios · agencias</text>
+</g>
+</svg>
